@@ -1,63 +1,94 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00B8D4&center=true&vCenter=true&random=false&width=435&lines=Hi%2C+I'm+Ray+Mondrag%C3%B3n+%F0%9F%91%8B"/>
-</div>
+<p align="right"><b>English</b> · <a href="README.es.md">Español</a></p>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/header-dark.svg"><img alt="Ray Mondragón" src="assets/en/header-light.svg" width="100%"></picture>
 
-## 👨‍💻 About Me
-- 🚀 Aspiring Software Developer with a passion for clean code.
-- 💡 Exploring the intersection of technology and education.
-- 🎯 Mission: Bridge the gap between complex programming concepts and beginners.
-- 🌱 Advocate for open-source collaboration and continuous learning.
-- 🦾 When not coding: Fitness enthusiast and passionate swimmer.
-</div>
+I build web and mobile products end to end: database, API, apps and the store listing. I run [Kodeo](https://kodeo.mx), a small software studio, and I'm building [Selo](https://selo.com.mx).
 
-## 🚀 Top Technologies & Tools
+<p>
+  <a href="https://raymondraagon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/link-portfolio-dark.svg"><img alt="portfolio" src="assets/en/link-portfolio-light.svg" height="46"></picture></a>
+  <a href="https://www.linkedin.com/in/raymondragonn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/link-linkedin-dark.svg"><img alt="linkedin" src="assets/en/link-linkedin-light.svg" height="46"></picture></a>
+  <a href="mailto:raymondraagon@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/link-email-dark.svg"><img alt="email" src="assets/en/link-email-light.svg" height="46"></picture></a>
+  <a href="https://drive.google.com/file/d/11ZbLs7v3kZCYqo0rpgC_e8fsjW8NtEiQ/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/link-resume-dark.svg"><img alt="resume" src="assets/en/link-resume-light.svg" height="46"></picture></a>
+</p>
 
-### Languages & Frameworks
-[![C Badge](https://img.shields.io/badge/-C-00599C?style=for-the-badge&labelColor=black&logo=c&logoColor=00599C)](#)
-[![C++ Badge](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&labelColor=black&logo=c%2B%2B&logoColor=00599C)](#)
-[![Java Badge](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&labelColor=black&logo=openjdk&logoColor=ED8B00)](#)
-[![Python Badge](https://img.shields.io/badge/-Python-3670A0?style=for-the-badge&labelColor=black&logo=python&logoColor=3670A0)](#)
-[![HTML5 Badge](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&labelColor=black&logo=html5&logoColor=E34F26)](#)
-[![CSS3 Badge](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&labelColor=black&logo=css3&logoColor=1572B6)](#)
-[![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#)
-[![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#)
-[![NodeJS Badge](https://img.shields.io/badge/-NodeJS-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#)
+### Featured
 
-### Databases & Version Control
-[![MySQL Badge](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&labelColor=black&logo=mysql&logoColor=white)](#)
-[![PostgreSQL Badge](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&labelColor=black&logo=postgresql&logoColor=white)](#)
-[![Git Badge](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&labelColor=black&logo=git&logoColor=F05032)](#)
-[![GitHub Badge](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&labelColor=black&logo=github&logoColor=white)](#)
+<table>
+<tr><td><a href="https://selo.com.mx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/cards/selo-dark.svg"><img alt="selo" src="assets/en/cards/selo-light.svg" width="400"></picture></a></td><td><a href="https://github.com/raymondragonn/Kodeo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/cards/kodeo-dark.svg"><img alt="kodeo" src="assets/en/cards/kodeo-light.svg" width="400"></picture></a></td></tr>
+<tr><td><a href="https://github.com/raymondragonn/programar-redes-meta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/cards/programar-redes-meta-dark.svg"><img alt="programar-redes-meta" src="assets/en/cards/programar-redes-meta-light.svg" width="400"></picture></a></td><td><a href="https://github.com/raymondragonn/ShareBill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/cards/sharebill-dark.svg"><img alt="sharebill" src="assets/en/cards/sharebill-light.svg" width="400"></picture></a></td></tr>
+<tr><td><a href="https://github.com/raymondragonn/SonrisWeb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/cards/sonris-dark.svg"><img alt="sonris" src="assets/en/cards/sonris-light.svg" width="400"></picture></a></td><td><a href="https://www.holatudi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/cards/tudi-dark.svg"><img alt="tudi" src="assets/en/cards/tudi-light.svg" width="400"></picture></a></td></tr>
+</table>
 
-### Development Tools
-[![VS Code Badge](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&labelColor=black&logo=visual-studio-code&logoColor=007ACC)](#)
-[![Postman Badge](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&labelColor=black&logo=postman&logoColor=FF6C37)](#)
-[![Jira Badge](https://img.shields.io/badge/-Jira-0052CC?style=for-the-badge&labelColor=black&logo=jira&logoColor=0052CC)](#)
-[![Laragon Badge](https://img.shields.io/badge/-Laragon-0E83CD?style=for-the-badge&labelColor=black&logo=laragon&logoColor=0E83CD)](#)
-[![OBS Studio Badge](https://img.shields.io/badge/-OBS%20Studio-302E31?style=for-the-badge&labelColor=black&logo=obs-studio&logoColor=white)](#)
+### Stack
 
-### Collaboration & Design
-[![Figma Badge](https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&labelColor=black&logo=figma&logoColor=F24E1E)](#)
-[![Notion Badge](https://img.shields.io/badge/-Notion-000000?style=for-the-badge&labelColor=black&logo=notion&logoColor=white)](#)
-[![Trello Badge](https://img.shields.io/badge/-Trello-026AA7?style=for-the-badge&labelColor=black&logo=trello&logoColor=026AA7)](#)
-[![Discord Badge](https://img.shields.io/badge/-Discord-5865F2?style=for-the-badge&labelColor=black&logo=discord&logoColor=5865F2)](#)
-[![Arduino Badge](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&labelColor=black&logo=arduino&logoColor=00979D)](#)
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/angular/ffffff"><img alt="angular" src="https://cdn.simpleicons.org/angular/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/ffffff"><img alt="react" src="https://cdn.simpleicons.org/react/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/astro/ffffff"><img alt="astro" src="https://cdn.simpleicons.org/astro/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/typescript/ffffff"><img alt="typescript" src="https://cdn.simpleicons.org/typescript/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tailwindcss/ffffff"><img alt="tailwindcss" src="https://cdn.simpleicons.org/tailwindcss/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/laravel/ffffff"><img alt="laravel" src="https://cdn.simpleicons.org/laravel/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/php/ffffff"><img alt="php" src="https://cdn.simpleicons.org/php/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/ffffff"><img alt="python" src="https://cdn.simpleicons.org/python/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/fastapi/ffffff"><img alt="fastapi" src="https://cdn.simpleicons.org/fastapi/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postgresql/ffffff"><img alt="postgresql" src="https://cdn.simpleicons.org/postgresql/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/ffffff"><img alt="mysql" src="https://cdn.simpleicons.org/mysql/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/ffffff"><img alt="docker" src="https://cdn.simpleicons.org/docker/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/githubactions/ffffff"><img alt="githubactions" src="https://cdn.simpleicons.org/githubactions/000000" width="30" height="30"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/linux/ffffff"><img alt="linux" src="https://cdn.simpleicons.org/linux/000000" width="30" height="30"></picture>&nbsp;
+</p>
 
-## 📫 Connect with me
-<div align="left">
-  
-[![Linkedin Badge](https://img.shields.io/badge/-Ray_Mondragón-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raymondragonn/) 
-[![Instagram Badge](https://img.shields.io/badge/-@raymondragonn-e84393?style=flat&labelColor=e84393&logo=instagram&logoColor=white)](https://www.instagram.com/raymondragonn/) 
-[![Gmail Badge](https://img.shields.io/badge/-Ray_Mondragón-c0392b?style=flat&labelColor=c0392b&logo=gmail&logoColor=white)](mailto:raymondragonn@gmail.com)
-[![Resume Badge](https://img.shields.io/badge/Resume%20%2F%20CV-black?style=flat&logo=readthedocs&logoColor=white)](https://drive.google.com/file/d/11ZbLs7v3kZCYqo0rpgC_e8fsjW8NtEiQ/view?usp=sharing)
-</div>
+### Activity
 
-## 📊 GitHub Stats
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raymondragonn&layout=compact&langs_count=8&theme=tokyonight"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=raymondragonn&show_icons=true&theme=tokyonight"/>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stats-dark.svg"><img alt="Activity" src="assets/en/stats-light.svg" width="100%"></picture>
 
-## 👥 Profile Views
-[![](https://visitcount.itsvg.in/api?id=raymondragonn&icon=7&color=0)](https://visitcount.itsvg.in)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img alt="Contribution graph with a snake eating the contributions" src="assets/snake-light.svg" width="100%"></picture>
+
+### All projects
+
+<details>
+<summary><b>Work</b> · 14 repositories</summary>
+
+- [ApiCosmetologiaAixa](https://github.com/raymondragonn/ApiCosmetologiaAixa): PHP and MySQL REST API for the Cosmetología Aixa services catalog and contact form
+- [ApiNodejsCosmetologiaAixa](https://github.com/raymondragonn/ApiNodejsCosmetologiaAixa): Express and MongoDB API with JWT auth for the Cosmetología Aixa website
+- [AranzaMondragonWeb](https://github.com/raymondragonn/AranzaMondragonWeb): Landing page for a women's fitness coach with Calendly booking built with Angular
+- [BackEnd-WebFuneral-Memorial](https://github.com/raymondragonn/BackEnd-WebFuneral-Memorial): PHP and MySQL API for condolence messages on the Memorial Veracruz page
+- [BackEnd-WeddingWebsite-FerAndSean](https://github.com/raymondragonn/BackEnd-WeddingWebsite-FerAndSean): PHP and MySQL RSVP API for the Fer & Sean wedding website
+- [Fac2GoBackEnd](https://github.com/raymondragonn/Fac2GoBackEnd): Reactive invoicing API with Spring Boot, Azure Cosmos DB and SW Sapien CFDI stamping
+- [Fac2GoFrontEnd](https://github.com/raymondragonn/Fac2GoFrontEnd): Electronic invoicing (CFDI 4.0) portal for customers and admins built with Angular
+- [GRCARDENASWeb-Astro](https://github.com/raymondragonn/GRCARDENASWeb-Astro): Corporate website for GR Cárdenas Construcciones built with Astro and PHP
+- [Kodeo](https://github.com/raymondragonn/Kodeo): Website and client portal of the Kodeo agency with Astro, React, PHP and Stripe
+- [SonrisWeb](https://github.com/raymondragonn/SonrisWeb): Bilingual website with client edit mode for Sonris dental clinic in Madrid
+- [Stratpharma-Iberia](https://github.com/raymondragonn/Stratpharma-Iberia): Product website for Stratpharma Iberia wound-care products built with React
+- [WebCosmetologiaAixa](https://github.com/raymondragonn/WebCosmetologiaAixa): Landing page and service admin for Cosmetología Aixa built with Angular
+- [WebFuneral](https://github.com/raymondragonn/WebFuneral): Online memorial page proposal for Memorial Veracruz funeral home built with Angular
+- [WeddingWebsite-FerAndSean](https://github.com/raymondragonn/WeddingWebsite-FerAndSean): Bilingual wedding website with RSVP form for Fer & Sean built with React
+
+</details>
+<details>
+<summary><b>Personal</b> · 8 repositories</summary>
+
+- [BackPageMyServices](https://github.com/raymondragonn/BackPageMyServices): PHP endpoint that emails leads from the services landing page via PHPMailer
+- [Calculadora](https://github.com/raymondragonn/Calculadora): Basic calculator PWA built with HTML, CSS and vanilla JavaScript
+- [Listado-Personas](https://github.com/raymondragonn/Listado-Personas): Angular CRUD practice app for a people list with Firebase auth and database
+- [PageMyServices](https://github.com/raymondragonn/PageMyServices): Freelance web services landing page with a lead form, built with Angular
+- [Panel-Administrador](https://github.com/raymondragonn/Panel-Administrador): Angular admin panel to create, edit and delete services or products
+- [programar-redes-meta](https://github.com/raymondragonn/programar-redes-meta): Agent Skill that schedules Facebook and Instagram posts via the Meta Graph API
+- [ShareBill](https://github.com/raymondragonn/ShareBill): Bill-splitting app with AI receipt scanning, built with React Native and FastAPI
+- [SimpleNotesApp](https://github.com/raymondragonn/SimpleNotesApp): Starter Android notes app scaffold in Kotlin with Jetpack Compose
+
+</details>
+<details>
+<summary><b>Academic</b> · 9 repositories</summary>
+
+- [CardisomaGuanhumi](https://github.com/raymondragonn/CardisomaGuanhumi): Angular platform supporting blue land crab conservation in Alvarado, Veracruz
+- [ConquerAndWin](https://github.com/raymondragonn/ConquerAndWin): 2D pirate exploration game with a linked-list inventory, built with OpenGL and Freeglut
+- [GasEmissionExtension](https://github.com/raymondragonn/GasEmissionExtension): Django site with emission maps for six countries, a REST API and Gemini answers
+- [GasEmissions](https://github.com/raymondragonn/GasEmissions): Django prototype mapping CO2 and methane emissions by US state
+- [InventarioTienda](https://github.com/raymondragonn/InventarioTienda): Java console store inventory with the DAO pattern, JDBC and MySQL
+- [KodeoTask](https://github.com/raymondragonn/KodeoTask): Collaborative task manager client built with Angular
+- [KodeoTaskBackend](https://github.com/raymondragonn/KodeoTaskBackend): Plain Java TCP/UDP task server with REST API, notifications and MySQL
+- [SistemaGestionStreamming](https://github.com/raymondragonn/SistemaGestionStreamming): Console movie streaming catalog in C using sorting, search and dynamic programming
+- [WayPoint](https://github.com/raymondragonn/WayPoint): Android app to save geotagged waypoints with photos, audio and tags on a map
+
+</details>

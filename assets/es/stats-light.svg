@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="262" viewBox="0 0 860 262" role="img" aria-label="GitHub stats">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .t { fill: #000000; font-size: 15px; font-weight: 650; }
+  .k { fill: #000000; fill-opacity: .6; font-size: 13px; }
+  .v { fill: #000000; font-size: 18px; font-weight: 650; }
+  .f { opacity: 0; animation: in .6s ease-out forwards; }
+  .b { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes in { to { opacity: 1; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @media (prefers-reduced-motion: reduce) { .f { animation: none; opacity: 1; } .b { animation: none; transform: none; } }
+</style>
+<defs>
+  <linearGradient id="fst" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#000000" stop-opacity=".035"/>
+    <stop offset="1" stop-color="#000000" stop-opacity=".012"/>
+  </linearGradient>
+  <linearGradient id="sst" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
+    <stop offset=".45" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="hst" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+    <stop offset=".35" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="dst" x="-10%" y="-10%" width="120%" height="140%">
+    <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#000000" flood-opacity=".10"/>
+  </filter>
+</defs>
+<rect x="10" y="8" width="840" height="236" rx="40" fill="url(#fst)" filter="url(#dst)"/><rect x="10" y="8" width="840" height="236" rx="40" fill="url(#sst)"/><rect x="10.5" y="8.5" width="839" height="235" rx="39.5" fill="none" stroke="url(#hst)" stroke-width="1"/><rect x="10" y="8" width="840" height="236" rx="40" fill="none" stroke="#000000" stroke-opacity=".09"/>
+<text x="46" y="50" class="t">Actividad</text><text x="446" y="50" class="t">Lenguajes más usados</text>
+<line x1="416" y1="36" x2="416" y2="216" stroke="#000000" stroke-opacity=".12"/>
+<g class="f" style="animation-delay:0.00s"><text x="46" y="84" class="k">Contribuciones, último año</text><text x="384" y="84" class="v" text-anchor="end">104</text></g><g class="f" style="animation-delay:0.15s"><text x="46" y="118" class="k">Días activos, último año</text><text x="384" y="118" class="v" text-anchor="end">29</text></g><g class="f" style="animation-delay:0.30s"><text x="46" y="152" class="k">Día con más actividad</text><text x="384" y="152" class="v" text-anchor="end">33 contribuciones</text></g><g class="f" style="animation-delay:0.45s"><text x="46" y="186" class="k">Repositorios</text><text x="384" y="186" class="v" text-anchor="end">33</text></g><text x="446" y="80" class="k">JavaScript</text><text x="800" y="80" class="k" text-anchor="end">47.2%</text><rect x="540" y="71" width="200" height="8" rx="4" fill="#000000" fill-opacity=".1"/><rect class="b" style="animation-delay:0.30s" x="540" y="71" width="94" height="8" rx="4" fill="#000000" fill-opacity="0.90"/><text x="446" y="104" class="k">HTML</text><text x="800" y="104" class="k" text-anchor="end">17.6%</text><rect x="540" y="95" width="200" height="8" rx="4" fill="#000000" fill-opacity=".1"/><rect class="b" style="animation-delay:0.40s" x="540" y="95" width="35" height="8" rx="4" fill="#000000" fill-opacity="0.78"/><text x="446" y="128" class="k">SCSS</text><text x="800" y="128" class="k" text-anchor="end">13.5%</text><rect x="540" y="119" width="200" height="8" rx="4" fill="#000000" fill-opacity=".1"/><rect class="b" style="animation-delay:0.50s" x="540" y="119" width="27" height="8" rx="4" fill="#000000" fill-opacity="0.66"/><text x="446" y="152" class="k">Python</text><text x="800" y="152" class="k" text-anchor="end">10.3%</text><rect x="540" y="143" width="200" height="8" rx="4" fill="#000000" fill-opacity=".1"/><rect class="b" style="animation-delay:0.60s" x="540" y="143" width="21" height="8" rx="4" fill="#000000" fill-opacity="0.54"/><text x="446" y="176" class="k">CSS</text><text x="800" y="176" class="k" text-anchor="end">4.6%</text><rect x="540" y="167" width="200" height="8" rx="4" fill="#000000" fill-opacity=".1"/><rect class="b" style="animation-delay:0.70s" x="540" y="167" width="9" height="8" rx="4" fill="#000000" fill-opacity="0.42"/><text x="446" y="200" class="k">TypeScript</text><text x="800" y="200" class="k" text-anchor="end">3.9%</text><rect x="540" y="191" width="200" height="8" rx="4" fill="#000000" fill-opacity=".1"/><rect class="b" style="animation-delay:0.80s" x="540" y="191" width="8" height="8" rx="4" fill="#000000" fill-opacity="0.30"/>
+<text x="46" y="224" class="k">Actualizado 2026-12-06</text>
+</svg>
