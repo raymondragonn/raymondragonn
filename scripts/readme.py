@@ -12,7 +12,7 @@ U = "raymondragonn"
 DESTACADOS = [  # slug de la tarjeta, enlace
     ("selo", "https://selo.com.mx"), ("kodeo", "https://kodeo.mx"),
     ("programar-redes-meta", f"https://github.com/{U}/programar-redes-meta"),
-    ("sharebill", f"https://github.com/{U}/ShareBill"), ("sonris", "https://sonris.es"),
+    ("sharebill", "https://devpost.com/software/sharebill"), ("sonris", "https://sonris.es"),
     ("tudi", "https://www.holatudi.com"),
 ]
 LINKS = [("portfolio", "https://raymondraagon.com"), ("linkedin", f"https://www.linkedin.com/in/{U}/"),

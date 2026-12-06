@@ -15,7 +15,7 @@ Construyo productos web y móviles de punta a punta: base de datos, API, apps y 
 
 <table>
 <tr><td><a href="https://selo.com.mx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/cards/selo-dark.svg"><img alt="selo" src="assets/es/cards/selo-light.svg" width="400"></picture></a></td><td><a href="https://kodeo.mx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/cards/kodeo-dark.svg"><img alt="kodeo" src="assets/es/cards/kodeo-light.svg" width="400"></picture></a></td></tr>
-<tr><td><a href="https://github.com/raymondragonn/programar-redes-meta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/cards/programar-redes-meta-dark.svg"><img alt="programar-redes-meta" src="assets/es/cards/programar-redes-meta-light.svg" width="400"></picture></a></td><td><a href="https://github.com/raymondragonn/ShareBill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/cards/sharebill-dark.svg"><img alt="sharebill" src="assets/es/cards/sharebill-light.svg" width="400"></picture></a></td></tr>
+<tr><td><a href="https://github.com/raymondragonn/programar-redes-meta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/cards/programar-redes-meta-dark.svg"><img alt="programar-redes-meta" src="assets/es/cards/programar-redes-meta-light.svg" width="400"></picture></a></td><td><a href="https://devpost.com/software/sharebill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/cards/sharebill-dark.svg"><img alt="sharebill" src="assets/es/cards/sharebill-light.svg" width="400"></picture></a></td></tr>
 <tr><td><a href="https://sonris.es"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/cards/sonris-dark.svg"><img alt="sonris" src="assets/es/cards/sonris-light.svg" width="400"></picture></a></td><td><a href="https://www.holatudi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/cards/tudi-dark.svg"><img alt="tudi" src="assets/es/cards/tudi-light.svg" width="400"></picture></a></td></tr>
 </table>
 
@@ -47,19 +47,21 @@ Construyo productos web y móviles de punta a punta: base de datos, API, apps y 
 ### Todos los proyectos
 
 <details>
-<summary><b>Laboral</b> · 14 repositorios</summary>
+<summary><b>Laboral</b> · 16 repositorios</summary>
 
 - [ApiCosmetologiaAixa](https://github.com/raymondragonn/ApiCosmetologiaAixa): API REST en PHP y MySQL para el catálogo de servicios y el contacto de Cosmetología Aixa
 - [ApiNodejsCosmetologiaAixa](https://github.com/raymondragonn/ApiNodejsCosmetologiaAixa): API en Express y MongoDB con autenticación JWT para el sitio de Cosmetología Aixa
 - [AranzaMondragonWeb](https://github.com/raymondragonn/AranzaMondragonWeb): Landing para una coach de fitness para mujeres, con reservas en Calendly, en Angular
 - [BackEnd-WebFuneral-Memorial](https://github.com/raymondragonn/BackEnd-WebFuneral-Memorial): API en PHP y MySQL para los mensajes de condolencia de Memorial Veracruz
 - [BackEnd-WeddingWebsite-FerAndSean](https://github.com/raymondragonn/BackEnd-WeddingWebsite-FerAndSean): API en PHP y MySQL para confirmar asistencia a la boda de Fer y Sean
+- [BackEndFlechaAmarilla](https://github.com/raymondragonn/BackEndFlechaAmarilla): Spring Boot API that issues, stamps and emails CFDI 4.0 invoices for Flecha Amarilla
 - [Fac2GoBackEnd](https://github.com/raymondragonn/Fac2GoBackEnd): API de facturación reactiva con Spring Boot, Azure Cosmos DB y timbrado CFDI de SW Sapien
 - [Fac2GoFrontEnd](https://github.com/raymondragonn/Fac2GoFrontEnd): Portal de facturación electrónica CFDI 4.0 para clientes y administradores, en Angular
 - [GRCARDENASWeb-Astro](https://github.com/raymondragonn/GRCARDENASWeb-Astro): Sitio corporativo de GR Cárdenas Construcciones en Astro y PHP
 - [Kodeo](https://github.com/raymondragonn/Kodeo): Sitio y portal de clientes de la agencia Kodeo con Astro, React, PHP y Stripe
 - [SonrisWeb](https://github.com/raymondragonn/SonrisWeb): Sitio bilingüe con modo edición para la clínica dental Sonris en Madrid
 - [Stratpharma-Iberia](https://github.com/raymondragonn/Stratpharma-Iberia): Sitio de productos para el cuidado de heridas de Stratpharma Iberia, en React
+- [TudiBackend](https://github.com/raymondragonn/TudiBackend): FastAPI back end for the Tudi e-learning platform with Stripe payments
 - [WebCosmetologiaAixa](https://github.com/raymondragonn/WebCosmetologiaAixa): Landing y administración de servicios para Cosmetología Aixa, en Angular
 - [WebFuneral](https://github.com/raymondragonn/WebFuneral): Propuesta de página memorial en línea para la funeraria Memorial Veracruz, en Angular
 - [WeddingWebsite-FerAndSean](https://github.com/raymondragonn/WeddingWebsite-FerAndSean): Sitio bilingüe de boda con confirmación de asistencia para Fer y Sean, en React
