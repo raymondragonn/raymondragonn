@@ -17,7 +17,7 @@ DESTACADOS = [  # slug de la tarjeta, enlace
 ]
 LINKS = [("portfolio", "https://raymondraagon.com"), ("linkedin", f"https://www.linkedin.com/in/{U}/"),
          ("email", "mailto:raymondraagon@gmail.com"),
-         ("resume", "https://drive.google.com/file/d/11ZbLs7v3kZCYqo0rpgC_e8fsjW8NtEiQ/view?usp=sharing")]
+         ("resume", "")]
 STACK = ["angular", "react", "astro", "typescript", "tailwindcss", "laravel", "php", "python", "fastapi",
          "postgresql", "mysql", "docker", "githubactions", "linux"]
 
@@ -110,7 +110,8 @@ def proyectos(lang, x):
 
 def readme(lang, x):
     a = f"assets/{lang}"
-    links = "\n".join(f'  <a href="{h}">{pic(f"{a}/link-{k}", k, " height=\"46\"")}</a>' for k, h in LINKS)
+    links = "\n".join(f'  <a href="{h.replace("{LANG}", lang.upper())}">{pic(f"{a}/link-{k}", k, " height=\"46\"")}</a>'
+                      for k, h in LINKS if h)
     filas = ""
     for i in range(0, len(DESTACADOS), 2):
         filas += "<tr>" + "".join(f'<td><a href="{h}">{pic(f"{a}/cards/{s}", s, " width=\"400\"")}</a></td>'
