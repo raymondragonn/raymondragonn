@@ -39,6 +39,14 @@ TXT = {
 }
 
 ES = {  # descripción en español de cada repo público
+    "ActividadSimpleNotesApp": "App Android de notas con almacenamiento local en Room, en Kotlin",
+    "BackendCangrejoAzul": "Back end en FastAPI de la plataforma de ciencia ciudadana para el cangrejo azul",
+    "BackEndFlechaAmarilla": "API en Spring Boot que emite, timbra y envía facturas CFDI 4.0 para Flecha Amarilla",
+    "BackSpringHackathon": "API de hackathon en Spring Boot con autenticación JWT y timbrado de facturas CFDI",
+    "NasaHackthon": "Base en Django de un proyecto de equipo para el NASA Space Apps Challenge",
+    "ProyectoFinalAzure": "API de facturación reactiva en Spring Boot sobre Azure Cosmos DB con timbrado CFDI",
+    "ProyectoProgramacionRedes": "Chat grupal en tiempo real con WebSockets, STOMP y SockJS en Spring Boot",
+    "TudiBackend": "Back end en FastAPI de la plataforma de cursos Tudi, con pagos por Stripe",
     "ApiCosmetologiaAixa": "API REST en PHP y MySQL para el catálogo de servicios y el contacto de Cosmetología Aixa",
     "ApiNodejsCosmetologiaAixa": "API en Express y MongoDB con autenticación JWT para el sitio de Cosmetología Aixa",
     "AranzaMondragonWeb": "Landing para una coach de fitness para mujeres, con reservas en Calendly, en Angular",

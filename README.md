@@ -68,11 +68,13 @@ I build web and mobile products end to end: database, API, apps and the store li
 
 </details>
 <details>
-<summary><b>Personal</b> · 8 repositories</summary>
+<summary><b>Personal</b> · 10 repositories</summary>
 
 - [BackPageMyServices](https://github.com/raymondragonn/BackPageMyServices): PHP endpoint that emails leads from the services landing page via PHPMailer
+- [BackSpringHackathon](https://github.com/raymondragonn/BackSpringHackathon): Hackathon Spring Boot API with JWT auth and CFDI invoice stamping
 - [Calculadora](https://github.com/raymondragonn/Calculadora): Basic calculator PWA built with HTML, CSS and vanilla JavaScript
 - [Listado-Personas](https://github.com/raymondragonn/Listado-Personas): Angular CRUD practice app for a people list with Firebase auth and database
+- [NasaHackthon](https://github.com/raymondragonn/NasaHackthon): Django starter scaffold for a NASA Space Apps Challenge team project
 - [PageMyServices](https://github.com/raymondragonn/PageMyServices): Freelance web services landing page with a lead form, built with Angular
 - [Panel-Administrador](https://github.com/raymondragonn/Panel-Administrador): Angular admin panel to create, edit and delete services or products
 - [programar-redes-meta](https://github.com/raymondragonn/programar-redes-meta): Agent Skill that schedules Facebook and Instagram posts via the Meta Graph API
@@ -81,8 +83,10 @@ I build web and mobile products end to end: database, API, apps and the store li
 
 </details>
 <details>
-<summary><b>Academic</b> · 9 repositories</summary>
+<summary><b>Academic</b> · 13 repositories</summary>
 
+- [ActividadSimpleNotesApp](https://github.com/raymondragonn/ActividadSimpleNotesApp): Android note-taking app with local Room storage built in Kotlin
+- [BackendCangrejoAzul](https://github.com/raymondragonn/BackendCangrejoAzul): FastAPI back end for a blue land crab conservation citizen-science platform
 - [CardisomaGuanhumi](https://github.com/raymondragonn/CardisomaGuanhumi): Angular platform supporting blue land crab conservation in Alvarado, Veracruz
 - [ConquerAndWin](https://github.com/raymondragonn/ConquerAndWin): 2D pirate exploration game with a linked-list inventory, built with OpenGL and Freeglut
 - [GasEmissionExtension](https://github.com/raymondragonn/GasEmissionExtension): Django site with emission maps for six countries, a REST API and Gemini answers
@@ -90,6 +94,8 @@ I build web and mobile products end to end: database, API, apps and the store li
 - [InventarioTienda](https://github.com/raymondragonn/InventarioTienda): Java console store inventory with the DAO pattern, JDBC and MySQL
 - [KodeoTask](https://github.com/raymondragonn/KodeoTask): Collaborative task manager client built with Angular
 - [KodeoTaskBackend](https://github.com/raymondragonn/KodeoTaskBackend): Plain Java TCP/UDP task server with REST API, notifications and MySQL
+- [ProyectoFinalAzure](https://github.com/raymondragonn/ProyectoFinalAzure): Reactive Spring Boot invoicing API on Azure Cosmos DB with CFDI stamping
+- [ProyectoProgramacionRedes](https://github.com/raymondragonn/ProyectoProgramacionRedes): Real-time group chat with Spring Boot WebSockets, STOMP and SockJS
 - [SistemaGestionStreamming](https://github.com/raymondragonn/SistemaGestionStreamming): Console movie streaming catalog in C using sorting, search and dynamic programming
 - [WayPoint](https://github.com/raymondragonn/WayPoint): Android app to save geotagged waypoints with photos, audio and tags on a map
 

@@ -54,25 +54,27 @@ Construyo productos web y móviles de punta a punta: base de datos, API, apps y 
 - [AranzaMondragonWeb](https://github.com/raymondragonn/AranzaMondragonWeb): Landing para una coach de fitness para mujeres, con reservas en Calendly, en Angular
 - [BackEnd-WebFuneral-Memorial](https://github.com/raymondragonn/BackEnd-WebFuneral-Memorial): API en PHP y MySQL para los mensajes de condolencia de Memorial Veracruz
 - [BackEnd-WeddingWebsite-FerAndSean](https://github.com/raymondragonn/BackEnd-WeddingWebsite-FerAndSean): API en PHP y MySQL para confirmar asistencia a la boda de Fer y Sean
-- [BackEndFlechaAmarilla](https://github.com/raymondragonn/BackEndFlechaAmarilla): Spring Boot API that issues, stamps and emails CFDI 4.0 invoices for Flecha Amarilla
+- [BackEndFlechaAmarilla](https://github.com/raymondragonn/BackEndFlechaAmarilla): API en Spring Boot que emite, timbra y envía facturas CFDI 4.0 para Flecha Amarilla
 - [Fac2GoBackEnd](https://github.com/raymondragonn/Fac2GoBackEnd): API de facturación reactiva con Spring Boot, Azure Cosmos DB y timbrado CFDI de SW Sapien
 - [Fac2GoFrontEnd](https://github.com/raymondragonn/Fac2GoFrontEnd): Portal de facturación electrónica CFDI 4.0 para clientes y administradores, en Angular
 - [GRCARDENASWeb-Astro](https://github.com/raymondragonn/GRCARDENASWeb-Astro): Sitio corporativo de GR Cárdenas Construcciones en Astro y PHP
 - [Kodeo](https://github.com/raymondragonn/Kodeo): Sitio y portal de clientes de la agencia Kodeo con Astro, React, PHP y Stripe
 - [SonrisWeb](https://github.com/raymondragonn/SonrisWeb): Sitio bilingüe con modo edición para la clínica dental Sonris en Madrid
 - [Stratpharma-Iberia](https://github.com/raymondragonn/Stratpharma-Iberia): Sitio de productos para el cuidado de heridas de Stratpharma Iberia, en React
-- [TudiBackend](https://github.com/raymondragonn/TudiBackend): FastAPI back end for the Tudi e-learning platform with Stripe payments
+- [TudiBackend](https://github.com/raymondragonn/TudiBackend): Back end en FastAPI de la plataforma de cursos Tudi, con pagos por Stripe
 - [WebCosmetologiaAixa](https://github.com/raymondragonn/WebCosmetologiaAixa): Landing y administración de servicios para Cosmetología Aixa, en Angular
 - [WebFuneral](https://github.com/raymondragonn/WebFuneral): Propuesta de página memorial en línea para la funeraria Memorial Veracruz, en Angular
 - [WeddingWebsite-FerAndSean](https://github.com/raymondragonn/WeddingWebsite-FerAndSean): Sitio bilingüe de boda con confirmación de asistencia para Fer y Sean, en React
 
 </details>
 <details>
-<summary><b>Personal</b> · 8 repositorios</summary>
+<summary><b>Personal</b> · 10 repositorios</summary>
 
 - [BackPageMyServices](https://github.com/raymondragonn/BackPageMyServices): Endpoint en PHP que envía por correo los contactos de la landing de servicios
+- [BackSpringHackathon](https://github.com/raymondragonn/BackSpringHackathon): API de hackathon en Spring Boot con autenticación JWT y timbrado de facturas CFDI
 - [Calculadora](https://github.com/raymondragonn/Calculadora): Calculadora básica como PWA en HTML, CSS y JavaScript
 - [Listado-Personas](https://github.com/raymondragonn/Listado-Personas): Práctica CRUD en Angular de una lista de personas con Firebase
+- [NasaHackthon](https://github.com/raymondragonn/NasaHackthon): Base en Django de un proyecto de equipo para el NASA Space Apps Challenge
 - [PageMyServices](https://github.com/raymondragonn/PageMyServices): Landing de servicios web freelance con formulario de contacto, en Angular
 - [Panel-Administrador](https://github.com/raymondragonn/Panel-Administrador): Panel en Angular para crear, editar y borrar servicios o productos
 - [programar-redes-meta](https://github.com/raymondragonn/programar-redes-meta): Skill para agentes que programa posts en Facebook e Instagram con la Graph API de Meta
@@ -81,8 +83,10 @@ Construyo productos web y móviles de punta a punta: base de datos, API, apps y 
 
 </details>
 <details>
-<summary><b>Académico</b> · 9 repositorios</summary>
+<summary><b>Académico</b> · 13 repositorios</summary>
 
+- [ActividadSimpleNotesApp](https://github.com/raymondragonn/ActividadSimpleNotesApp): App Android de notas con almacenamiento local en Room, en Kotlin
+- [BackendCangrejoAzul](https://github.com/raymondragonn/BackendCangrejoAzul): Back end en FastAPI de la plataforma de ciencia ciudadana para el cangrejo azul
 - [CardisomaGuanhumi](https://github.com/raymondragonn/CardisomaGuanhumi): Plataforma en Angular para la conservación del cangrejo azul en Alvarado, Veracruz
 - [ConquerAndWin](https://github.com/raymondragonn/ConquerAndWin): Juego 2D de exploración pirata con inventario en lista enlazada, en OpenGL y Freeglut
 - [GasEmissionExtension](https://github.com/raymondragonn/GasEmissionExtension): Sitio en Django con mapas de emisiones de seis países, API REST y respuestas de Gemini
@@ -90,6 +94,8 @@ Construyo productos web y móviles de punta a punta: base de datos, API, apps y 
 - [InventarioTienda](https://github.com/raymondragonn/InventarioTienda): Inventario de tienda en consola con Java, patrón DAO, JDBC y MySQL
 - [KodeoTask](https://github.com/raymondragonn/KodeoTask): Cliente en Angular de un gestor de tareas colaborativo
 - [KodeoTaskBackend](https://github.com/raymondragonn/KodeoTaskBackend): Servidor de tareas en Java con TCP/UDP, API REST, notificaciones y MySQL
+- [ProyectoFinalAzure](https://github.com/raymondragonn/ProyectoFinalAzure): API de facturación reactiva en Spring Boot sobre Azure Cosmos DB con timbrado CFDI
+- [ProyectoProgramacionRedes](https://github.com/raymondragonn/ProyectoProgramacionRedes): Chat grupal en tiempo real con WebSockets, STOMP y SockJS en Spring Boot
 - [SistemaGestionStreamming](https://github.com/raymondragonn/SistemaGestionStreamming): Catálogo de streaming en consola con C: ordenamiento, búsqueda y programación dinámica
 - [WayPoint](https://github.com/raymondragonn/WayPoint): App Android para guardar puntos geolocalizados con fotos, audio y etiquetas en un mapa
 
