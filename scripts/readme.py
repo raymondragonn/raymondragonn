@@ -10,9 +10,9 @@ RAIZ = Path(__file__).resolve().parent.parent
 U = "raymondragonn"
 
 DESTACADOS = [  # slug de la tarjeta, enlace
-    ("selo", "https://selo.com.mx"), ("kodeo", f"https://github.com/{U}/Kodeo"),
+    ("selo", "https://selo.com.mx"), ("kodeo", "https://kodeo.mx"),
     ("programar-redes-meta", f"https://github.com/{U}/programar-redes-meta"),
-    ("sharebill", f"https://github.com/{U}/ShareBill"), ("sonris", f"https://github.com/{U}/SonrisWeb"),
+    ("sharebill", f"https://github.com/{U}/ShareBill"), ("sonris", "https://sonris.es"),
     ("tudi", "https://www.holatudi.com"),
 ]
 LINKS = [("portfolio", "https://raymondraagon.com"), ("linkedin", f"https://www.linkedin.com/in/{U}/"),
