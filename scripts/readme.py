@@ -17,7 +17,7 @@ DESTACADOS = [  # slug de la tarjeta, enlace
 ]
 LINKS = [("portfolio", "https://raymondraagon.com"), ("linkedin", f"https://www.linkedin.com/in/{U}/"),
          ("email", "mailto:raymondraagon@gmail.com"),
-         ("resume", "")]
+         ("resume", "https://drive.google.com/drive/folders/1uYKUOCRvvPdqvrrAerPiTqpf3Geabo7o?usp=sharing")]
 STACK = ["angular", "react", "astro", "typescript", "tailwindcss", "laravel", "php", "python", "fastapi",
          "postgresql", "mysql", "docker", "githubactions", "linux"]
 

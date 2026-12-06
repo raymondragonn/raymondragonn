@@ -8,6 +8,7 @@ I build web and mobile products end to end: database, API, apps and the store li
   <a href="https://raymondraagon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/link-portfolio-dark.svg"><img alt="portfolio" src="assets/en/link-portfolio-light.svg" height="46"></picture></a>
   <a href="https://www.linkedin.com/in/raymondragonn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/link-linkedin-dark.svg"><img alt="linkedin" src="assets/en/link-linkedin-light.svg" height="46"></picture></a>
   <a href="mailto:raymondraagon@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/link-email-dark.svg"><img alt="email" src="assets/en/link-email-light.svg" height="46"></picture></a>
+  <a href="https://drive.google.com/drive/folders/1uYKUOCRvvPdqvrrAerPiTqpf3Geabo7o?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/link-resume-dark.svg"><img alt="resume" src="assets/en/link-resume-light.svg" height="46"></picture></a>
 </p>
 
 ### Featured

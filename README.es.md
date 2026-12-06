@@ -8,6 +8,7 @@ Construyo productos web y móviles de punta a punta: base de datos, API, apps y 
   <a href="https://raymondraagon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/link-portfolio-dark.svg"><img alt="portfolio" src="assets/es/link-portfolio-light.svg" height="46"></picture></a>
   <a href="https://www.linkedin.com/in/raymondragonn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/link-linkedin-dark.svg"><img alt="linkedin" src="assets/es/link-linkedin-light.svg" height="46"></picture></a>
   <a href="mailto:raymondraagon@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/link-email-dark.svg"><img alt="email" src="assets/es/link-email-light.svg" height="46"></picture></a>
+  <a href="https://drive.google.com/drive/folders/1uYKUOCRvvPdqvrrAerPiTqpf3Geabo7o?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/link-resume-dark.svg"><img alt="resume" src="assets/es/link-resume-light.svg" height="46"></picture></a>
 </p>
 
 ### Destacados
