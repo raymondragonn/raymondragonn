@@ -49,54 +49,54 @@ I build web and mobile products end to end: database, API, apps and the store li
 <details>
 <summary><b>Work</b> · 16 repositories</summary>
 
-- [ApiCosmetologiaAixa](https://github.com/raymondragonn/ApiCosmetologiaAixa): PHP and MySQL REST API for the Cosmetología Aixa services catalog and contact form
-- [ApiNodejsCosmetologiaAixa](https://github.com/raymondragonn/ApiNodejsCosmetologiaAixa): Express and MongoDB API with JWT auth for the Cosmetología Aixa website
-- [AranzaMondragonWeb](https://github.com/raymondragonn/AranzaMondragonWeb): Landing page for a women's fitness coach with Calendly booking built with Angular
-- [BackEnd-WebFuneral-Memorial](https://github.com/raymondragonn/BackEnd-WebFuneral-Memorial): PHP and MySQL API for condolence messages on the Memorial Veracruz page
-- [BackEnd-WeddingWebsite-FerAndSean](https://github.com/raymondragonn/BackEnd-WeddingWebsite-FerAndSean): PHP and MySQL RSVP API for the Fer & Sean wedding website
-- [BackEndFlechaAmarilla](https://github.com/raymondragonn/BackEndFlechaAmarilla): Spring Boot API that issues, stamps and emails CFDI 4.0 invoices for Flecha Amarilla
-- [Fac2GoBackEnd](https://github.com/raymondragonn/Fac2GoBackEnd): Reactive invoicing API with Spring Boot, Azure Cosmos DB and SW Sapien CFDI stamping
-- [Fac2GoFrontEnd](https://github.com/raymondragonn/Fac2GoFrontEnd): Electronic invoicing (CFDI 4.0) portal for customers and admins built with Angular
-- [GRCARDENASWeb-Astro](https://github.com/raymondragonn/GRCARDENASWeb-Astro): Corporate website for GR Cárdenas Construcciones built with Astro and PHP
-- [Kodeo](https://github.com/raymondragonn/Kodeo): Website and client portal of the Kodeo agency with Astro, React, PHP and Stripe
-- [SonrisWeb](https://github.com/raymondragonn/SonrisWeb): Bilingual website with client edit mode for Sonris dental clinic in Madrid
-- [Stratpharma-Iberia](https://github.com/raymondragonn/Stratpharma-Iberia): Product website for Stratpharma Iberia wound-care products built with React
-- [TudiBackend](https://github.com/raymondragonn/TudiBackend): FastAPI back end for the Tudi e-learning platform with Stripe payments
-- [WebCosmetologiaAixa](https://github.com/raymondragonn/WebCosmetologiaAixa): Landing page and service admin for Cosmetología Aixa built with Angular
-- [WebFuneral](https://github.com/raymondragonn/WebFuneral): Online memorial page proposal for Memorial Veracruz funeral home built with Angular
-- [WeddingWebsite-FerAndSean](https://github.com/raymondragonn/WeddingWebsite-FerAndSean): Bilingual wedding website with RSVP form for Fer & Sean built with React
+- [aixa-landingpage-web-back](https://github.com/raymondragonn/aixa-landingpage-web-back): PHP and MySQL REST API for the Cosmetología Aixa services catalog and contact form
+- [aixa-landingpage-web-front](https://github.com/raymondragonn/aixa-landingpage-web-front): Landing page and service admin for Cosmetología Aixa built with Angular
+- [aixa_node-landingpage-web-back](https://github.com/raymondragonn/aixa_node-landingpage-web-back): Express and MongoDB API with JWT auth for the Cosmetología Aixa website
+- [aranza-landingpage-web-front](https://github.com/raymondragonn/aranza-landingpage-web-front): Landing page for a women's fitness coach with Calendly booking built with Angular
+- [fac2go-app-web-back](https://github.com/raymondragonn/fac2go-app-web-back): Reactive invoicing API with Spring Boot, Azure Cosmos DB and SW Sapien CFDI stamping
+- [fac2go-app-web-front](https://github.com/raymondragonn/fac2go-app-web-front): Electronic invoicing (CFDI 4.0) portal for customers and admins built with Angular
+- [ferandsean-site-web-back](https://github.com/raymondragonn/ferandsean-site-web-back): PHP and MySQL RSVP API for the Fer & Sean wedding website
+- [ferandsean-site-web-front](https://github.com/raymondragonn/ferandsean-site-web-front): Bilingual wedding website with RSVP form for Fer & Sean built with React
+- [flecha_amarilla-app-web-back](https://github.com/raymondragonn/flecha_amarilla-app-web-back): Spring Boot API that issues, stamps and emails CFDI 4.0 invoices for Flecha Amarilla
+- [grcardenas-site-web-front](https://github.com/raymondragonn/grcardenas-site-web-front): Corporate website for GR Cárdenas Construcciones built with Astro and PHP
+- [kodeo-site-web-front](https://github.com/raymondragonn/kodeo-site-web-front): Website and client portal of the Kodeo agency with Astro, React, PHP and Stripe
+- [memorial-site-web-back](https://github.com/raymondragonn/memorial-site-web-back): PHP and MySQL API for condolence messages on the Memorial Veracruz page
+- [memorial-site-web-front](https://github.com/raymondragonn/memorial-site-web-front): Online memorial page proposal for Memorial Veracruz funeral home built with Angular
+- [sonris-site-web-front](https://github.com/raymondragonn/sonris-site-web-front): Bilingual website with client edit mode for Sonris dental clinic in Madrid
+- [stratpharma-catalog-web-front](https://github.com/raymondragonn/stratpharma-catalog-web-front): Product website for Stratpharma Iberia wound-care products built with React
+- [tudi-app-web-back](https://github.com/raymondragonn/tudi-app-web-back): FastAPI back end for the Tudi e-learning platform with Stripe payments
 
 </details>
 <details>
 <summary><b>Personal</b> · 10 repositories</summary>
 
-- [BackPageMyServices](https://github.com/raymondragonn/BackPageMyServices): PHP endpoint that emails leads from the services landing page via PHPMailer
-- [BackSpringHackathon](https://github.com/raymondragonn/BackSpringHackathon): Hackathon Spring Boot API with JWT auth and CFDI invoice stamping
-- [Calculadora](https://github.com/raymondragonn/Calculadora): Basic calculator PWA built with HTML, CSS and vanilla JavaScript
-- [Listado-Personas](https://github.com/raymondragonn/Listado-Personas): Angular CRUD practice app for a people list with Firebase auth and database
-- [NasaHackthon](https://github.com/raymondragonn/NasaHackthon): Django starter scaffold for a NASA Space Apps Challenge team project
-- [PageMyServices](https://github.com/raymondragonn/PageMyServices): Freelance web services landing page with a lead form, built with Angular
-- [Panel-Administrador](https://github.com/raymondragonn/Panel-Administrador): Angular admin panel to create, edit and delete services or products
+- [calculadora-app-web-front](https://github.com/raymondragonn/calculadora-app-web-front): Basic calculator PWA built with HTML, CSS and vanilla JavaScript
+- [hackathon_cfdi-app-web-back](https://github.com/raymondragonn/hackathon_cfdi-app-web-back): Hackathon Spring Boot API with JWT auth and CFDI invoice stamping
+- [listado_personas-app-web-front](https://github.com/raymondragonn/listado_personas-app-web-front): Angular CRUD practice app for a people list with Firebase auth and database
+- [myservices-landingpage-web-back](https://github.com/raymondragonn/myservices-landingpage-web-back): PHP endpoint that emails leads from the services landing page via PHPMailer
+- [myservices-landingpage-web-front](https://github.com/raymondragonn/myservices-landingpage-web-front): Freelance web services landing page with a lead form, built with Angular
+- [nasa_spaceapps-site-web-full](https://github.com/raymondragonn/nasa_spaceapps-site-web-full): Django starter scaffold for a NASA Space Apps Challenge team project
+- [panel_admin-app-web-front](https://github.com/raymondragonn/panel_admin-app-web-front): Angular admin panel to create, edit and delete services or products
 - [programar-redes-meta](https://github.com/raymondragonn/programar-redes-meta): Agent Skill that schedules Facebook and Instagram posts via the Meta Graph API
-- [ShareBill](https://github.com/raymondragonn/ShareBill): Bill-splitting app with AI receipt scanning, built with React Native and FastAPI
-- [SimpleNotesApp](https://github.com/raymondragonn/SimpleNotesApp): Starter Android notes app scaffold in Kotlin with Jetpack Compose
+- [sharebill-app-mobile-full](https://github.com/raymondragonn/sharebill-app-mobile-full): Bill-splitting app with AI receipt scanning, built with React Native and FastAPI
+- [simple_notes-app-mobile-front](https://github.com/raymondragonn/simple_notes-app-mobile-front): Starter Android notes app scaffold in Kotlin with Jetpack Compose
 
 </details>
 <details>
 <summary><b>Academic</b> · 13 repositories</summary>
 
-- [ActividadSimpleNotesApp](https://github.com/raymondragonn/ActividadSimpleNotesApp): Android note-taking app with local Room storage built in Kotlin
-- [BackendCangrejoAzul](https://github.com/raymondragonn/BackendCangrejoAzul): FastAPI back end for a blue land crab conservation citizen-science platform
-- [CardisomaGuanhumi](https://github.com/raymondragonn/CardisomaGuanhumi): Angular platform supporting blue land crab conservation in Alvarado, Veracruz
-- [ConquerAndWin](https://github.com/raymondragonn/ConquerAndWin): 2D pirate exploration game with a linked-list inventory, built with OpenGL and Freeglut
-- [GasEmissionExtension](https://github.com/raymondragonn/GasEmissionExtension): Django site with emission maps for six countries, a REST API and Gemini answers
-- [GasEmissions](https://github.com/raymondragonn/GasEmissions): Django prototype mapping CO2 and methane emissions by US state
-- [InventarioTienda](https://github.com/raymondragonn/InventarioTienda): Java console store inventory with the DAO pattern, JDBC and MySQL
-- [KodeoTask](https://github.com/raymondragonn/KodeoTask): Collaborative task manager client built with Angular
-- [KodeoTaskBackend](https://github.com/raymondragonn/KodeoTaskBackend): Plain Java TCP/UDP task server with REST API, notifications and MySQL
-- [ProyectoFinalAzure](https://github.com/raymondragonn/ProyectoFinalAzure): Reactive Spring Boot invoicing API on Azure Cosmos DB with CFDI stamping
-- [ProyectoProgramacionRedes](https://github.com/raymondragonn/ProyectoProgramacionRedes): Real-time group chat with Spring Boot WebSockets, STOMP and SockJS
-- [SistemaGestionStreamming](https://github.com/raymondragonn/SistemaGestionStreamming): Console movie streaming catalog in C using sorting, search and dynamic programming
-- [WayPoint](https://github.com/raymondragonn/WayPoint): Android app to save geotagged waypoints with photos, audio and tags on a map
+- [azure_facturacion-app-web-back](https://github.com/raymondragonn/azure_facturacion-app-web-back): Reactive Spring Boot invoicing API on Azure Cosmos DB with CFDI stamping
+- [cangrejo_azul-site-web-back](https://github.com/raymondragonn/cangrejo_azul-site-web-back): FastAPI back end for a blue land crab conservation citizen-science platform
+- [cangrejo_azul-site-web-front](https://github.com/raymondragonn/cangrejo_azul-site-web-front): Angular platform supporting blue land crab conservation in Alvarado, Veracruz
+- [chat_websockets-app-web-full](https://github.com/raymondragonn/chat_websockets-app-web-full): Real-time group chat with Spring Boot WebSockets, STOMP and SockJS
+- [conquerandwin-game-desktop-full](https://github.com/raymondragonn/conquerandwin-game-desktop-full): 2D pirate exploration game with a linked-list inventory, built with OpenGL and Freeglut
+- [gas_emissions-site-web-full](https://github.com/raymondragonn/gas_emissions-site-web-full): Django prototype mapping CO2 and methane emissions by US state
+- [gas_emissions_v2-site-web-full](https://github.com/raymondragonn/gas_emissions_v2-site-web-full): Django site with emission maps for six countries, a REST API and Gemini answers
+- [inventario_tienda-app-console-full](https://github.com/raymondragonn/inventario_tienda-app-console-full): Java console store inventory with the DAO pattern, JDBC and MySQL
+- [kodeotask-app-web-back](https://github.com/raymondragonn/kodeotask-app-web-back): Plain Java TCP/UDP task server with REST API, notifications and MySQL
+- [kodeotask-app-web-front](https://github.com/raymondragonn/kodeotask-app-web-front): Collaborative task manager client built with Angular
+- [simple_notes_room-app-mobile-full](https://github.com/raymondragonn/simple_notes_room-app-mobile-full): Android note-taking app with local Room storage built in Kotlin
+- [streaming_catalog-app-console-full](https://github.com/raymondragonn/streaming_catalog-app-console-full): Console movie streaming catalog in C using sorting, search and dynamic programming
+- [waypoint-app-mobile-full](https://github.com/raymondragonn/waypoint-app-mobile-full): Android app to save geotagged waypoints with photos, audio and tags on a map
 
 </details>
